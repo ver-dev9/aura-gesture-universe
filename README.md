@@ -119,7 +119,7 @@ src/
 
 ## Deployment (Vercel)
 
-< [Production deployment: READY](https://vercel.com/ver-dev9/aura-gesture-universe) >
+**Vercel production deployment:** [READY — open project](https://vercel.com/ver-dev9/aura-gesture-universe)
 
 **Live deployment:** [Open AURA](https://aura-gesture-universe.vercel.app)  
 **Latest production deployment:** [View deployment](https://vercel.com/ver-dev9/aura-gesture-universe/F1rs1kwMsNvNvrajcX5XJrZ3BprG)  

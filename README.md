@@ -119,14 +119,21 @@ src/
 
 ## Deployment (Vercel)
 
+< [Production deployment: READY](https://vercel.com/ver-dev9/aura-gesture-universe) >
+
+**Live deployment:** [Open AURA](https://aura-gesture-universe.vercel.app)  
+**Latest production deployment:** [View deployment](https://vercel.com/ver-dev9/aura-gesture-universe/F1rs1kwMsNvNvrajcX5XJrZ3BprG)  
+**Deployment status:** `READY` (verified on 6 December 2026)  
+**Vercel project:** [aura-gesture-universe](https://vercel.com/ver-dev9/aura-gesture-universe)
+
+The latest production deployment completed successfully on Vercel. Its deployment aliases include `aura-gesture-universe.vercel.app` and `aura-gesture-universe-ver-dev9.vercel.app`. Vercel Authentication protection is enabled for Vercel-hosted deployment URLs, so visitors may need access to the project to open them.
+
 This repository includes `vercel.json` configured for Vite static output (`dist`) with SPA rewrites and `Permissions-Policy: camera=(self), microphone=(self)`.
 
 1. Push this repository to GitHub (`ver-dev9/aura-gesture-universe`).
 2. Import the repository in [Vercel](https://vercel.com/new).
 3. Framework Preset: **Vite** · Build Command: `npm run build` · Output Directory: `dist`.
 4. Deploy — HTTPS is provisioned automatically so webcam access works out of the box.
-
----
 
 ## Screenshots
 

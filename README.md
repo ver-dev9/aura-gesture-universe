@@ -1,6 +1,9 @@
 # AURA — The Gesture-Controlled Universe
 
-**AURA** is an AI-powered interactive 3D particle universe controlled in real time through hand gestures using your webcam. Built to run 100% locally in any modern browser—with zero backend dependencies—AURA pairs **MediaPipe Hand Landmarker** computer vision with custom **Three.js / WebGL GLSL particle shaders**.
+< [Live Demo](https://aura-gesture-universe.vercel.app/) >
+
+**AURA** is an interactive 3D particle universe that uses AI-powered hand tracking to let users control and transform cosmic formations in real time. Built with React, Three.js, WebGL shaders, and MediaPipe, it brings touch-free interaction directly to the browser.
+
 
 ---
 

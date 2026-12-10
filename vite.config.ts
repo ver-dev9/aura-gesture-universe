@@ -4,19 +4,11 @@ import react from '@vitejs/plugin-react';
 export default defineConfig({
   plugins: [react()],
   build: {
-    target: 'esnext',
-    sourcemap: false,
+    target: 'es2020',
+    chunkSizeWarningLimit: 1200,
     rollupOptions: {
-      output: {
-        manualChunks: {
-          three: ['three', '@react-three/fiber', '@react-three/drei'],
-          mediapipe: ['@mediapipe/tasks-vision'],
-          motion: ['framer-motion'],
-        },
-      },
+      output: { manualChunks: { three: ['three'], mediapipe: ['@mediapipe/tasks-vision'] } },
     },
   },
-  optimizeDeps: {
-    exclude: ['@mediapipe/tasks-vision'],
-  },
+  optimizeDeps: { exclude: ['@mediapipe/tasks-vision'] },
 });
